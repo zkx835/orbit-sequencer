@@ -1,12 +1,18 @@
 # Orbit · 环形音乐序列器
 
+**[▶ 开始编曲 · Play Orbit ↗](https://zkx835.github.io/orbit-sequencer/)**
+
+按播放键，点击圆环上的点修改音符，然后导出 WAV。
+
+Press Play, toggle notes on the rings and export a WAV loop.
+
 Draw a four-track loop on a rotating record and export it as a WAV file.
 
 让节奏看得见。四条圆环共用一根指针，点一下就能听到这一步在下一圈怎样改变旋律。右侧的直线轨道与圆环同步。
 
 ![Orbit · 环形音乐序列器 · local preview](docs/preview.png)
 
-## 快速体验 / Quick start
+## 本地运行 / Run locally
 
 Modern browser · Web Audio · standalone HTML · optional Python 3
 
